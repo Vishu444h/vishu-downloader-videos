@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Vishu Video Downloader</title>
+<style>
+body{
+font-family: Arial;
+text-align:center;
+margin-top:100px;
+background:#111;
+color:white;
+}
+
+input{
+width:80%;
+padding:10px;
+font-size:16px;
+}
+
+button{
+padding:10px 20px;
+margin-top:20px;
+font-size:18px;
+background:red;
+color:white;
+border:none;
+cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Vishu Video Downloader</h1>
+
+<input id="link" placeholder="Paste video link here">
+
+<br>
+
+<button onclick="download()">Download</button>
+
+<script>
+function download(){
+let url = document.getElementById("link").value;
+
+window.open(url);
+}
+</script>
+
+</body>
+</html>
